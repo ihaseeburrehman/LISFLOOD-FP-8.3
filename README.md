@@ -6,10 +6,14 @@ unchanged.
 
 Archived release: [Zenodo, DOI 10.5281/zenodo.13121119](https://doi.org/10.5281/zenodo.13121119).
 
+New to LISFLOOD-FP? Start with [GETTING_STARTED.md](GETTING_STARTED.md): build, check and
+run a first simulation on an NVIDIA or Apple GPU.
+
 ## Contents
 
 ```
 README.md                    this file
+GETTING_STARTED.md           from download to a first GPU simulation
 LICENSE                      GNU General Public License v3.0
 source/                      the complete source, ready to compile
 lisflood-8.2-to-8.3.patch    the same changes as one patch to the official 8.2
